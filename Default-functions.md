@@ -349,20 +349,6 @@ num("1") # returns 1/1
 
 ---
 
-### plot_function
-
-```
-plot_function(l, r, dx, afn)
-```
-
-Plots the provided anonymous function from the left bound to the right bound (both inclusive) with a specified step of dx.
-
-```python
-plot_function(pi, 2pi, 0.01, :(x): cos(x)) 
-```
-
----
-
 ### plot_functions
 
 ```
