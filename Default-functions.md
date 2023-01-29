@@ -192,6 +192,20 @@ exp(2, 2) # returns 4
 
 ---
 
+### filter
+
+```
+filter(pred, coll)
+```
+
+Selects all items from coll where pred returns true.
+
+```python
+floor(:(x): even(x), range(0, 10)) # returns [0, 2, 4, 6, 8]
+```
+
+---
+
 ### floor
 
 ```
@@ -301,6 +315,36 @@ Returns the modulo between number and divisor.
 
 ```python
 mod(6, 3) # returns 0
+```
+
+---
+
+### not
+
+```
+not(x)
+```
+
+Returns the opposite logical value of x.
+
+```python
+not(true) # returns false
+not(not(true)) # returns true
+```
+
+---
+
+### num
+
+```
+num(x)
+```
+
+Parses x as a number.
+
+```python
+num("1.5") # returns 3/2
+num("1") # returns 1/1
 ```
 
 ---
