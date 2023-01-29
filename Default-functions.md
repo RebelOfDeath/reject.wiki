@@ -177,13 +177,28 @@ discriminant(1, 3, 4)
 
 ---
 
+### even
+
+```
+even(x)
+```
+
+Returns true when x is even, false if not.
+
+```python
+even(2) # returns true
+even(3) # returns false
+```
+
+---
+
 ### exp
 
 ```
 exp(x, [n])
 ```
 
-Returns the determinant value of matrix x if n is not present. If n is present, returns the result of x to the power of n (`x^n`).
+If n is not present, returns x to the power of e (`e^n`). If n is present, returns the result of x to the power of n (`x^n`).
 
 ```python
 exp(2) # returns e^2
@@ -201,7 +216,7 @@ filter(pred, coll)
 Selects all items from coll where pred returns true.
 
 ```python
-floor(:(x): even(x), range(0, 10)) # returns [0, 2, 4, 6, 8]
+filter(:(x): even(x), range(0, 10)) # returns [0, 2, 4, 6, 8]
 ```
 
 ---
@@ -574,4 +589,19 @@ Returns the hyperbolic tangent of x. If argument radian is not provided or set t
 
 ```python
 tanh(1)
+```
+
+---
+
+### uneven
+
+```
+uneven(x)
+```
+
+Returns true when x is uneven, false if not.
+
+```python
+uneven(3) # returns true
+uneven(4) # returns false
 ```
