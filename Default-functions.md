@@ -272,7 +272,7 @@ get(coll, index)
 Gets the item at index index from collection coll. Returns false if there is no value.
 
 ```python
-append([1, 2, 3], 4) # returns [1, 2, 3, 4]
+get([1, 2, 3], 1) # returns 2
 ```
 
 ---
