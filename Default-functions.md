@@ -22,6 +22,20 @@ abs(z(4, 3)) # returns 5
 
 ---
 
+### append
+
+```
+append(coll, item)
+```
+
+Appends an item to the back of collection coll. Returns the updated collection. 
+
+```python
+append([1, 2, 3], 4) # returns [1, 2, 3, 4]
+```
+
+---
+
 ### arccot
 
 ```
@@ -247,6 +261,33 @@ Returns the greatest common denominator between two numbers.
 gcd(5, 3)
 ```
 
+---
+
+### get
+
+```
+get(coll, index)
+```
+
+Gets the item at index index from collection coll. Returns false if there is no value.
+
+```python
+append([1, 2, 3], 4) # returns [1, 2, 3, 4]
+```
+
+---
+
+### insert
+
+```
+insert(coll, index, item)
+```
+
+Inserts the specified item at index of coll. Returns the updated collection.
+
+```python
+insert([1, 2, 3], 0, 4) # returns [4, 1, 2, 3]
+```
 
 ---
 
@@ -288,6 +329,20 @@ Returns the logarithm of x. If base is not provided, base 10 is used by default.
 
 ```python
 log(1) # returns 0
+```
+
+---
+
+### map
+
+```
+map(afn, coll)
+```
+
+Returns the result of applying afn to all items in coll.
+
+```python
+map(:(x): x + 1, [1, 2, 3]) # returns [2, 3, 4]
 ```
 
 ---
@@ -449,6 +504,20 @@ range(1, 3, 0.5) # returns [1, 1.5, 2, 2.5]
 
 ---
 
+### reduce
+
+```
+reduce(afn, initialValue, coll)
+```
+
+Returns the result of applying afn to the initialValue and the first item in coll, then applying afn to that value and the second item in coll, until coll is exhausted.
+
+```python
+reduce(:(x, y): x + y, 0, [1, 2, 3]) # returns 6
+```
+
+---
+
 ### repeat
 
 ```
@@ -474,6 +543,20 @@ Returns the nth power root of x.
 
 ```python
 root(8, 3) # returns 2
+```
+
+---
+
+### set
+
+```
+set(coll, index, value)
+```
+
+Sets the value of coll at index to value. Returns the updated collection.
+
+```python
+set([1, 2, 3], 0, 2) # returns [2, 2, 3]
 ```
 
 ---
@@ -604,4 +687,19 @@ Returns true when x is uneven, false if not.
 ```python
 uneven(3) # returns true
 uneven(4) # returns false
+```
+
+---
+
+### z
+
+```
+z(real, imaginary)
+```
+
+Returns a complex number with the provided real and imaginary values.
+
+```python
+z(1, 1) # returns 1 + i
+z(2, 2) # returns 2 + 2i
 ```
