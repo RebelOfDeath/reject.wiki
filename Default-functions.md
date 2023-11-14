@@ -428,7 +428,7 @@ plot_functions(l, r, dx, afn)
 Plots the provided anonymous functions from the left bound to the right bound (both inclusive) with a specified step of dx.
 
 ```python
-plot_functions(pi, 2pi, 0.01, :(x): cos(x), :(x): sin(x)) 
+plot_functions(pi, 2 * pi, 0.01, :(x): cos(x), :(x): sin(x)) 
 ```
 
 ---
